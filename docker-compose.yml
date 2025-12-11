@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  xaosao-chat-frontend-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "5175:5175"
+    volumes:
+      - ./uploads:/usr/src/app/uploads
+    restart: always
